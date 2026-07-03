@@ -1,7 +1,7 @@
 [Desktop Entry]
 Name=Shortcuts
-GenericName=Shortcut Overlay
-Comment=View system shortcuts
+GenericName=Keyboard Shortcut Guide
+Comment=Review desktop shortcuts and open Keyboard Settings
 TryExec=io.elementary.shortcut-overlay
 Exec=io.elementary.shortcut-overlay
 Icon=preferences-desktop-keyboard
@@ -9,4 +9,4 @@ Type=Application
 Categories=Utility;Documentation;
 StartupNotify=true
 NoDisplay=false
-Keywords=cheatsheet;shortcut;overlay;keyboard;
+Keywords=cheatsheet;shortcut;overlay;keyboard;help;hotkey;window;workspace;quick settings;screenshot;

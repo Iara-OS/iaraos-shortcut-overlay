@@ -1,5 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!-- Copyright 2019-2024 elementary, Inc. <contact@elementary.io> -->
+<!-- Copyright 2026 IaraOS contributors -->
 <component type="desktop-application">
   <id>io.elementary.shortcut-overlay</id>
   <launchable type="desktop-id">io.elementary.shortcut-overlay</launchable>
@@ -8,14 +9,15 @@
   <project_license>GPL-3.0+</project_license>
 
   <name>Shortcuts</name>
-  <summary>View system shortcuts</summary>
+  <summary>Review and change desktop shortcuts</summary>
   <description>
-    <p></p>
+    <p>Shortcuts is IaraOS's built-in keyboard guide. It lists common desktop actions in one place and links directly to Keyboard Settings so shortcuts can be changed or reset.</p>
+    <p>The guide keeps important window, workspace, launcher, notification, quick settings, screenshot, and accessibility shortcuts discoverable without requiring users to search online documentation.</p>
   </description>
 
   <screenshots>
     <screenshot type="default">
-      <image>https://raw.githubusercontent.com/elementary/shortcut-overlay/8.0.0/data/screenshot.png</image>
+      <image>https://raw.githubusercontent.com/Iara-OS/shortcut-overlay/main/data/screenshot.png</image>
     </screenshot>
   </screenshots>
 
@@ -25,17 +27,16 @@
     <binary>io.elementary.shortcut-overlay</binary>
   </provides>
 
-  <url type="homepage">https://elementary.io/</url>
-  <url type="bugtracker">https://github.com/elementary/shortcut-overlay/issues</url>
-  <url type="donation">https://elementary.io/get-involved#funding</url>
-  <url type="help">https://github.com/elementary/shortcut-overlay/discussions</url>
-  <url type="translate">https://l10n.elementary.io/engage/desktop/</url>
+  <url type="homepage">https://github.com/Iara-OS</url>
+  <url type="bugtracker">https://github.com/Iara-OS/shortcut-overlay/issues</url>
+  <url type="help">https://github.com/Iara-OS/shortcut-overlay#iaraos-shortcut-overlay</url>
+  <url type="translate">https://github.com/Iara-OS/shortcut-overlay</url>
 
-  <developer id="org.elementaryos">
-    <name>elementary, Inc.</name>
+  <developer id="org.iaraos">
+    <name>IaraOS contributors</name>
   </developer>
-  <project_group>elementary</project_group>
-  <update_contact>contact_at_elementary.io</update_contact>
+  <project_group>IaraOS</project_group>
+  <update_contact>contact_at_iaraos.org</update_contact>
 
   <releases>
     <release version="8.1.0" date="2025-05-30">
