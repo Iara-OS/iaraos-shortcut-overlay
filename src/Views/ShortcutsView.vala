@@ -45,10 +45,13 @@ public class ShortcutOverlay.ShortcutsView : Gtk.Box {
         windows_listbox.append (new ShortcutLabel.from_gsettings (_("Switch applications:"), SCHEMA_WM, "switch-applications"));
         windows_listbox.append (new ShortcutLabel.from_gsettings (_("Switch windows:"), SCHEMA_WM, "switch-windows"));
         windows_listbox.append (new ShortcutLabel.from_gsettings (_("Switch windows in app:"), SCHEMA_WM, "switch-group"));
+        windows_listbox.append (new ShortcutLabel.from_gsettings (_("Show all windows:"), SCHEMA_GALA, "expose-all-windows"));
         windows_listbox.append (new ShortcutLabel.from_gsettings (_("Tile left:"), SCHEMA_MUTTER, "toggle-tiled-left"));
         windows_listbox.append (new ShortcutLabel.from_gsettings (_("Tile right:"), SCHEMA_MUTTER, "toggle-tiled-right"));
         windows_listbox.append (new ShortcutLabel.from_gsettings (_("Move to left workspace:"), SCHEMA_WM, "move-to-workspace-left"));
         windows_listbox.append (new ShortcutLabel.from_gsettings (_("Move to right workspace:"), SCHEMA_WM, "move-to-workspace-right"));
+        windows_listbox.append (new ShortcutLabel.from_gsettings (_("Move to first workspace:"), SCHEMA_GALA, "move-to-workspace-first"));
+        windows_listbox.append (new ShortcutLabel.from_gsettings (_("Move to last workspace:"), SCHEMA_GALA, "move-to-workspace-last"));
         windows_listbox.append (new ShortcutLabel.from_gsettings (_("Picture in Picture Mode:"), SCHEMA_GALA, "pip"));
 
         var workspaces_listbox = new Gtk.ListBox () {
@@ -70,6 +73,7 @@ public class ShortcutOverlay.ShortcutsView : Gtk.Box {
         workspaces_listbox.append (new ShortcutLabel.from_gsettings (_("Switch to first:"), SCHEMA_GALA, "switch-to-workspace-first"));
         workspaces_listbox.append (new ShortcutLabel.from_gsettings (_("Switch to new:"), SCHEMA_GALA, "switch-to-workspace-last"));
         workspaces_listbox.append (new ShortcutLabel.from_gsettings (_("Cycle workspaces:"), SCHEMA_GALA, "cycle-workspaces-next"));
+        workspaces_listbox.append (new ShortcutLabel.from_gsettings (_("Cycle workspaces backward:"), SCHEMA_GALA, "cycle-workspaces-previous"));
 
         var input_settings = new GLib.Settings ("org.gnome.desktop.input-sources");
         var xkb_options = input_settings.get_strv ("xkb-options");
@@ -150,6 +154,7 @@ public class ShortcutOverlay.ShortcutsView : Gtk.Box {
         screenshots_box.append (screenshots_listbox);
 
         screenshots_listbox.append (new ShortcutLabel.from_gsettings (_("Grab the whole screen:"), SCHEMA_GALA, "screenshot"));
+        screenshots_listbox.append (new ShortcutLabel.from_gsettings (_("Open screenshot tool:"), SCHEMA_GALA, "interactive-screenshot"));
         screenshots_listbox.append (new ShortcutLabel.from_gsettings (_("Copy the whole screen to clipboard:"), SCHEMA_GALA, "screenshot-clip"));
         screenshots_listbox.append (new ShortcutLabel.from_gsettings (_("Grab the current window:"), SCHEMA_GALA, "window-screenshot"));
         screenshots_listbox.append (new ShortcutLabel.from_gsettings (_("Copy the current window to clipboard:"), SCHEMA_GALA, "window-screenshot-clip"));
