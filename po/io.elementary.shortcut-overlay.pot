@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: io.elementary.shortcut-overlay\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2025-05-30 18:24+0000\n"
+"POT-Creation-Date: 2026-07-03 00:44-0300\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -22,141 +22,165 @@ msgid "Shortcuts"
 msgstr ""
 
 #: src/MainWindow.vala:30
-msgid "Keyboard Settings…"
+msgid "Search, Change, or Reset Shortcuts…"
 msgstr ""
 
 #: src/ShortcutLabel.vala:77
 msgid "Disabled"
 msgstr ""
 
-#: src/Views/ShortcutsView.vala:31
+#: src/Views/ShortcutsView.vala:33
 msgid "Windows"
 msgstr ""
 
-#: src/Views/ShortcutsView.vala:39
-msgid "Close window:"
-msgstr ""
-
-#: src/Views/ShortcutsView.vala:40
-msgid "Cycle windows:"
-msgstr ""
-
 #: src/Views/ShortcutsView.vala:41
-msgid "Toggle maximized:"
+msgid "Minimize window:"
 msgstr ""
 
 #: src/Views/ShortcutsView.vala:42
-msgid "Tile left:"
+msgid "Close window:"
 msgstr ""
 
 #: src/Views/ShortcutsView.vala:43
-msgid "Tile right:"
+msgid "Maximize or restore window:"
 msgstr ""
 
 #: src/Views/ShortcutsView.vala:44
-msgid "Move to left workspace:"
+msgid "Toggle fullscreen:"
 msgstr ""
 
 #: src/Views/ShortcutsView.vala:45
-msgid "Move to right workspace:"
+msgid "Switch applications:"
 msgstr ""
 
 #: src/Views/ShortcutsView.vala:46
+msgid "Switch windows:"
+msgstr ""
+
+#: src/Views/ShortcutsView.vala:47
+msgid "Switch windows in app:"
+msgstr ""
+
+#: src/Views/ShortcutsView.vala:48
+msgid "Tile left:"
+msgstr ""
+
+#: src/Views/ShortcutsView.vala:49
+msgid "Tile right:"
+msgstr ""
+
+#: src/Views/ShortcutsView.vala:50
+msgid "Move to left workspace:"
+msgstr ""
+
+#: src/Views/ShortcutsView.vala:51
+msgid "Move to right workspace:"
+msgstr ""
+
+#: src/Views/ShortcutsView.vala:52
 msgid "Picture in Picture Mode:"
 msgstr ""
 
-#: src/Views/ShortcutsView.vala:53
+#: src/Views/ShortcutsView.vala:59
 msgid "Workspaces"
 msgstr ""
 
-#: src/Views/ShortcutsView.vala:61
+#: src/Views/ShortcutsView.vala:67
 msgid "Multitasking View:"
 msgstr ""
 
-#: src/Views/ShortcutsView.vala:62
+#: src/Views/ShortcutsView.vala:68
 msgid "Switch left:"
 msgstr ""
 
-#: src/Views/ShortcutsView.vala:63
+#: src/Views/ShortcutsView.vala:69
 msgid "Switch right:"
 msgstr ""
 
-#: src/Views/ShortcutsView.vala:64
+#: src/Views/ShortcutsView.vala:70
 msgid "Switch to first:"
 msgstr ""
 
-#: src/Views/ShortcutsView.vala:65
+#: src/Views/ShortcutsView.vala:71
 msgid "Switch to new:"
 msgstr ""
 
-#: src/Views/ShortcutsView.vala:66
+#: src/Views/ShortcutsView.vala:72
 msgid "Cycle workspaces:"
 msgstr ""
 
-#: src/Views/ShortcutsView.vala:113
+#: src/Views/ShortcutsView.vala:119
 msgid "System"
 msgstr ""
 
-#: src/Views/ShortcutsView.vala:121
-msgid "Applications Menu:"
-msgstr ""
-
-#: src/Views/ShortcutsView.vala:122
-msgid "Cycle display mode:"
-msgstr ""
-
-#: src/Views/ShortcutsView.vala:123
-msgid "Zoom in:"
-msgstr ""
-
-#: src/Views/ShortcutsView.vala:124
-msgid "Zoom out:"
-msgstr ""
-
-#: src/Views/ShortcutsView.vala:125
-msgid "Lock screen:"
-msgstr ""
-
-#: src/Views/ShortcutsView.vala:126
-msgid "Log out:"
-msgstr ""
-
 #: src/Views/ShortcutsView.vala:127
-msgid "Switch keyboard layout:"
+msgid "Open Applications Menu:"
 msgstr ""
 
 #: src/Views/ShortcutsView.vala:128
-msgid "Toggle on-screen keyboard:"
+msgid "Open notifications:"
 msgstr ""
 
 #: src/Views/ShortcutsView.vala:129
-msgid "Toggle screen reader:"
+msgid "Open quick settings:"
+msgstr ""
+
+#: src/Views/ShortcutsView.vala:130
+msgid "Cycle display mode:"
+msgstr ""
+
+#: src/Views/ShortcutsView.vala:131
+msgid "Zoom in:"
+msgstr ""
+
+#: src/Views/ShortcutsView.vala:132
+msgid "Zoom out:"
+msgstr ""
+
+#: src/Views/ShortcutsView.vala:133
+msgid "Lock screen:"
+msgstr ""
+
+#: src/Views/ShortcutsView.vala:134
+msgid "Log out:"
+msgstr ""
+
+#: src/Views/ShortcutsView.vala:135
+msgid "Switch keyboard layout:"
 msgstr ""
 
 #: src/Views/ShortcutsView.vala:136
-msgid "Screenshots"
+msgid "Toggle on-screen keyboard:"
+msgstr ""
+
+#: src/Views/ShortcutsView.vala:137
+msgid "Toggle screen reader:"
 msgstr ""
 
 #: src/Views/ShortcutsView.vala:144
+msgid "Screenshots"
+msgstr ""
+
+#: src/Views/ShortcutsView.vala:152
 msgid "Grab the whole screen:"
 msgstr ""
 
-#: src/Views/ShortcutsView.vala:145
+#: src/Views/ShortcutsView.vala:153
 msgid "Copy the whole screen to clipboard:"
 msgstr ""
 
-#: src/Views/ShortcutsView.vala:146
+#: src/Views/ShortcutsView.vala:154
 msgid "Grab the current window:"
 msgstr ""
 
-#: src/Views/ShortcutsView.vala:147
+#: src/Views/ShortcutsView.vala:155
 msgid "Copy the current window to clipboard:"
 msgstr ""
 
-#: src/Views/ShortcutsView.vala:148
+#: src/Views/ShortcutsView.vala:156
 msgid "Select an area to grab:"
 msgstr ""
 
-#: src/Views/ShortcutsView.vala:149
+#: src/Views/ShortcutsView.vala:157
 msgid "Copy an area to clipboard:"
 msgstr ""

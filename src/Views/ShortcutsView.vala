@@ -22,6 +22,8 @@ public class ShortcutOverlay.ShortcutsView : Gtk.Box {
     private const string SCHEMA_MUTTER = "org.gnome.mutter.keybindings";
 
     construct {
+        string[] disabled_accels = {""};
+
         var windows_listbox = new Gtk.ListBox () {
             /* NONE will make screen reader announce "not selected" */
             selection_mode = BROWSE
@@ -36,9 +38,13 @@ public class ShortcutOverlay.ShortcutsView : Gtk.Box {
         windows_box.append (windows_header);
         windows_box.append (windows_listbox);
 
+        windows_listbox.append (new ShortcutLabel.from_gsettings (_("Minimize window:"), SCHEMA_WM, "minimize"));
         windows_listbox.append (new ShortcutLabel.from_gsettings (_("Close window:"), SCHEMA_WM, "close"));
-        windows_listbox.append (new ShortcutLabel.from_gsettings (_("Cycle windows:"), SCHEMA_WM, "switch-windows"));
-        windows_listbox.append (new ShortcutLabel.from_gsettings (_("Toggle maximized:"), SCHEMA_WM, "toggle-maximized"));
+        windows_listbox.append (new ShortcutLabel.from_gsettings (_("Maximize or restore window:"), SCHEMA_WM, "toggle-maximized"));
+        windows_listbox.append (new ShortcutLabel.from_gsettings (_("Toggle fullscreen:"), SCHEMA_WM, "toggle-fullscreen"));
+        windows_listbox.append (new ShortcutLabel.from_gsettings (_("Switch applications:"), SCHEMA_WM, "switch-applications"));
+        windows_listbox.append (new ShortcutLabel.from_gsettings (_("Switch windows:"), SCHEMA_WM, "switch-windows"));
+        windows_listbox.append (new ShortcutLabel.from_gsettings (_("Switch windows in app:"), SCHEMA_WM, "switch-group"));
         windows_listbox.append (new ShortcutLabel.from_gsettings (_("Tile left:"), SCHEMA_MUTTER, "toggle-tiled-left"));
         windows_listbox.append (new ShortcutLabel.from_gsettings (_("Tile right:"), SCHEMA_MUTTER, "toggle-tiled-right"));
         windows_listbox.append (new ShortcutLabel.from_gsettings (_("Move to left workspace:"), SCHEMA_WM, "move-to-workspace-left"));
@@ -118,7 +124,9 @@ public class ShortcutOverlay.ShortcutsView : Gtk.Box {
         system_box.append (system_header);
         system_box.append (system_listbox);
 
-        system_listbox.append (new ShortcutLabel.from_gsettings (_("Applications Menu:"), SCHEMA_GALA, "panel-main-menu"));
+        system_listbox.append (new ShortcutLabel.from_gsettings (_("Open Applications Menu:"), SCHEMA_GALA, "panel-main-menu"));
+        system_listbox.append (new ShortcutLabel (_("Open notifications:"), disabled_accels));
+        system_listbox.append (new ShortcutLabel (_("Open quick settings:"), disabled_accels));
         system_listbox.append (new ShortcutLabel.from_gsettings (_("Cycle display mode:"), SCHEMA_MUTTER, "switch-monitor"));
         system_listbox.append (new ShortcutLabel.from_gsettings (_("Zoom in:"), SCHEMA_GALA, "zoom-in"));
         system_listbox.append (new ShortcutLabel.from_gsettings (_("Zoom out:"), SCHEMA_GALA, "zoom-out"));

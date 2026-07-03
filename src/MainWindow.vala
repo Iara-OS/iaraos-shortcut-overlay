@@ -27,7 +27,7 @@ public class ShortcutOverlay.MainWindow : Gtk.Window, PantheonWayland.ExtendedBe
     construct {
         var shortcuts_view = new ShortcutsView ();
 
-        var settings_button = new Gtk.LinkButton.with_label ("settings://input/keyboard/shortcuts", _("Keyboard Settings…")) {
+        var settings_button = new Gtk.LinkButton.with_label ("settings://input/keyboard/shortcuts", _("Search, Change, or Reset Shortcuts…")) {
             halign = Gtk.Align.END
         };
 
